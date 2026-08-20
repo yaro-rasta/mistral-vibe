@@ -108,11 +108,6 @@ def parse_arguments() -> argparse.Namespace:
         "'streaming' for newline-delimited JSON per message, 'rich' for live styled streaming with progress.",
     )
     parser.add_argument(
-        "--auto-exit",
-        action="store_true",
-        help="In interactive TUI mode, automatically exit after completing the initial prompt.",
-    )
-    parser.add_argument(
         "--agent",
         metavar="NAME",
         default=None,
